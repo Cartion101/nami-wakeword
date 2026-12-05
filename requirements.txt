@@ -1,0 +1,9 @@
+numpy
+soundfile
+sounddevice
+sherpa-onnx
+psutil
+pywin32
+winsdk
+pypinyin
+edge-tts

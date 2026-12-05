@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+config.json
+assistant.log
+watch.log
+watch.lock
+keywords.generated.txt
+voice_out/
+*.bak

@@ -1,0 +1,47 @@
+{
+  "device": null,
+  "threshold": 0.25,
+  "music_exe": "cloudmusic.exe",
+  "wake_words": ["娜米"],
+  "tts": {
+    "backend": "edge",
+    "volume": 80,
+    "mute": false,
+    "edge": {
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "breeze": {
+      "api_key": "",
+      "voice": ""
+    },
+    "openai": {
+      "base_url": "",
+      "api_key": "",
+      "model": "tts-1",
+      "voice": "alloy"
+    },
+    "volcano": {
+      "appid": "",
+      "token": "",
+      "cluster": "volcano_tts",
+      "voice": "BV700_streaming"
+    },
+    "azure": {
+      "region": "",
+      "key": "",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "gptsovits": {
+      "url": "http://127.0.0.1:9880",
+      "ref_audio": "",
+      "prompt_text": ""
+    },
+    "custom": {
+      "url": "",
+      "method": "POST",
+      "headers": {},
+      "body": "{\"text\": \"{text}\"}",
+      "response": "audio"
+    }
+  }
+}
