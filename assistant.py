@@ -250,6 +250,12 @@ def run(device, threshold, cfg):
         blocksize=1600, latency="low", callback=callback,
     )
     if device is not None:
+        try:
+            sd.query_devices(device)
+        except Exception:
+            log(f"麦克风设备 {device} 不存在，改用默认")
+            device = None
+    if device is not None:
         kwargs["device"] = device
 
     log(f"启动语音助手，设备={device if device is not None else '默认'}；说唤醒词")
